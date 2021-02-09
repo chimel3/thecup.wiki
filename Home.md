@@ -1,5 +1,7 @@
-<pattern>
+[pattern]
 The Cup Wiki.
+
+
 
 
 
